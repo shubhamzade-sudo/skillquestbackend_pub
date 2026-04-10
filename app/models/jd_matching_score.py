@@ -10,7 +10,7 @@ class JDMatchingScore(Base):
     weighted_score = Column("weighted_score", Integer, nullable=True)
     recommendation = Column("Recommendation", Text, nullable=True)
     skills_gaps = Column("Skills_Gaps", Text, nullable=True)
-    recommended_training = Column("Recommended_Training", Text, nullable=True)
+    recommended_training = Column("Recommended_Traini", Text, nullable=True)
     jd_id = Column("jd_id", Integer, nullable=True, index=True)
 
     strengths = Column("strengths", Text, nullable=True)
