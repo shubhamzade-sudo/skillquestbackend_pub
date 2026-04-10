@@ -14,7 +14,8 @@ origins = [
     "http://localhost:3002",
     "http://127.0.0.1:3000",
     "https://dentsu-skillquest.netlify.app",
-    "https://skill-questz.netlify.app"
+    "https://skill-questz.netlify.app",
+    "https://skillquestz.netlify.app"
 ]
 
 app.add_middleware(
